@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bayu Aji Prayoga</title>
+
+  <!-- Font Modern -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --secondary: #7c3aed;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-light: #f8fafc;
+      --card-bg: rgba(255, 255, 255, 0.8);
+      --transition: 0.4s ease;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--text-dark);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      transition: var(--transition);
+    }
+
+    .container {
+      background-color: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 40px 50px;
+      max-width: 700px;
+      margin: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      transition: var(--transition);
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.8;
+      margin-bottom: 15px;
+      color: #334155;
+    }
+
+    .tombol-container {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    button {
+      margin: 10px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: white;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Mode Gelap */
+    .dark-mode {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: var(--text-light);
+    }
+
+    .dark-mode .container {
+      background-color: rgba(30, 41, 59, 0.85);
+    }
+
+    .dark-mode p {
+      color: #e2e8f0;
+    }
+
+    .dark-mode h1 {
+      color: #a5b4fc;
+    }
+
+    .dark-mode button {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bayu Aji Prayoga</h1>
+
+    <p>
+      Halo! Saya <strong>Bayu Aji Prayoga</strong>, mahasiswa <em>Teknik Informatika</em> di Universitas Teknologi Bandung.
+      Saya menyukai dunia desain, komunikasi digital, dan pengembangan media kreatif berbasis teknologi.
+    </p>
+
+    <p>
+      Selain kuliah, saya aktif di Himpunan Mahasiswa Teknik Informatika (HIMATIF) sebagai Kepala Departemen Kominfo,
+      yang menaungi bidang Humas dan Media Kreatif. Saya senang berkolaborasi dalam pembuatan konten digital dan strategi branding organisasi.
+    </p>
+
+    <p>
+      Website sederhana ini saya buat sebagai latihan pengembangan web satu halaman dengan HTML, CSS, dan JavaScript.
+      Tampilan ini menggunakan gaya modern minimalis dengan fitur mode terang dan gelap.
+    </p>
+
+    <div class="tombol-container">
+      <button onclick="tampilkanBiodata()">👤 Tampilkan Biodata</button>
+      <button onclick="toggleMode()">🌗 Ganti Mode Light/Dark</button>
+    </div>
+  </div>
+
+  <script>
+    // Menampilkan biodata melalui alert
+    function tampilkanBiodata() {
+      const biodata = `
+Nama: Bayu Aji Prayoga
+NIM: 2355201194
+Program Studi: Teknik Informatika
+Universitas: Universitas Teknologi Bandung
+Hobi: Desain, Editing, dan Menyanyi
+`;
+      alert(biodata);
+    }
+
+    // Mengaktifkan dan menonaktifkan mode gelap
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
